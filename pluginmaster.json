@@ -2,9 +2,9 @@
     "Author":  "Kouzukii / Asasiix",
     "Name":  "Price Insight China",
     "Punchline":  "悬停显示中国全区市场板最低价",
-    "Description":  "国服卫月插件。光标移到物品上时显示 Universalis 中国区最低挂单及服务器；按住 Shift 可展开前若干低价（每服一档）。基于 Price Insight。请勿与原版同时启用。",
+    "Description":  "国服卫月插件。悬停显示中国区最低价；按住 Shift 按单价列出前若干条挂单（可同服多条）。基于 Price Insight。请勿与原版同时启用。",
     "InternalName":  "PriceInsightChina",
-    "AssemblyVersion":  "2.12.0.0",
+    "AssemblyVersion":  "2.12.1.0",
     "RepoUrl":  "https://github.com/Asasiix/PriceInsightChina",
     "ApplicableVersion":  "any",
     "DalamudApiLevel":  15,
@@ -25,8 +25,8 @@
                          "ui",
                          "utility"
                      ],
-    "DownloadLinkInstall":  "https://github.com/Asasiix/PriceInsightChina/releases/download/v2.12.0.0/PriceInsightChina.zip",
-    "DownloadLinkUpdate":  "https://github.com/Asasiix/PriceInsightChina/releases/download/v2.12.0.0/PriceInsightChina.zip",
-    "DownloadLinkTesting":  "https://github.com/Asasiix/PriceInsightChina/releases/download/v2.12.0.0/PriceInsightChina.zip",
-    "LastUpdate":  1797157767
+    "DownloadLinkInstall":  "https://github.com/Asasiix/PriceInsightChina/releases/download/v2.12.1.0/PriceInsightChina.zip",
+    "DownloadLinkUpdate":  "https://github.com/Asasiix/PriceInsightChina/releases/download/v2.12.1.0/PriceInsightChina.zip",
+    "DownloadLinkTesting":  "https://github.com/Asasiix/PriceInsightChina/releases/download/v2.12.1.0/PriceInsightChina.zip",
+    "LastUpdate":  1797157912
 }
