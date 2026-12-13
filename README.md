@@ -10,15 +10,21 @@
 
 ## 安装
 
-在卫月设置中加入自定义插件仓库，即可在插件安装器里搜索安装：
+在卫月设置中加入自定义插件仓库（国内优先 jsDelivr）：
 
 ```text
-https://raw.githubusercontent.com/Asasiix/PriceInsightChina/main/pluginmaster.json
+https://cdn.jsdelivr.net/gh/Asasiix/PriceInsightChina@main/pluginmaster.json
 ```
 
-操作顺序：聊天框输入 `/xlsettings` → 实验性功能 → 自定义插件仓库 → 添加上述地址并保存 → `/xlplugins` 中搜索「Price Insight China」→ 安装并启用 → 停用原版 Price Insight。
+备用：
 
-若无法访问 `raw.githubusercontent.com`，可改用可用的 GitHub 加速前缀，路径保持不变；或从 [Releases](https://github.com/Asasiix/PriceInsightChina/releases) 下载 `PriceInsightChina.zip`，解压后在「开发插件位置」中指定其中的 `PriceInsightChina.dll`。
+```text
+https://fastly.jsdelivr.net/gh/Asasiix/PriceInsightChina@main/pluginmaster.json
+```
+
+操作顺序：`/xlsettings` → 实验性功能 → 自定义插件仓库 → 添加上述地址并保存 → `/xlplugins` 刷新后搜索「Price Insight China」→ 安装并启用 → 停用原版 Price Insight。
+
+说明：卫月要求 `pluginmaster.json` 顶层为 JSON 数组；安装包指向 jsDelivr 上的 `plugins/PriceInsightChina/latest.zip`，避免直接拉 GitHub Releases。若仍失败，可从 [Releases](https://github.com/Asasiix/PriceInsightChina/releases) 下载 zip，解压后在「开发插件位置」指定 `PriceInsightChina.dll`。
 
 ## 使用
 
