@@ -6,71 +6,47 @@
 
 ---
 
-## 给普通玩家：怎么装（不用编程）
+## 怎么装（推荐：加仓库链接）
 
-### 1. 下载
+不用自己下载、也不用编译。
 
-打开本仓库的 [Releases（发行版）](https://github.com/Asasiix/PriceInsightChina/releases) 页面，下载最新的：
+1. 游戏里输入 `/xlsettings`，打开卫月设置  
+2. 打开 **实验性功能**  
+3. 找到 **自定义插件仓库**，点 `+`，填入下面这一行：
 
-`PriceInsightChina-vxxxx.zip`
+```text
+https://raw.githubusercontent.com/Asasiix/PriceInsightChina/main/pluginmaster.json
+```
 
-解压到任意固定文件夹，例如：
+4. 保存  
+5. 打开插件安装器（`/xlplugins`），搜 **Price Insight China**，安装并启用  
+6. **关掉原来的 Price Insight**（两个一起开会重复显示价格）
 
-`C:\FF14Plugins\PriceInsightChina\`
+装好后，鼠标移到物品上就能看到 **「中国全区」** 那一行最低价。想刷新时，鼠标停在物品上按一下 **Alt**。设置命令：`/priceinsightcn`
 
-解压后里面应有 `PriceInsightChina.dll` 和 `PriceInsightChina.json`（还有一些 `.dll` 依赖，不要删）。
+> 若 raw.githubusercontent.com 打不开，可先开系统代理，或把链接换成你能访问的 GitHub 加速地址（把前面域名换成加速站，路径保持不变）。
 
-### 2. 告诉卫月这个插件在哪
+---
 
-1. 进游戏，聊天框输入：`/xlsettings`（打开卫月设置）
-2. 点 **实验性功能**
-3. 找到 **Dev Plugin Locations** / **开发插件位置**
-4. 点 `+`，选中刚才解压目录里的 **`PriceInsightChina.dll`**
-5. 勾选启用，保存
+## 备选：手动下 zip（网络不好时）
 
-### 3. 打开插件
-
-1. 打开卫月 **插件安装器**（一般是 `/xlplugins`）
-2. 找到 **开发插件 / Dev Plugins** 这一页（不是普通「全部插件」列表）
-3. 启用 **Price Insight China**
-4. **关掉原来的 Price Insight**（两个一起开会重复显示价格）
-
-### 4. 怎么用
-
-- 鼠标移到物品上，物品说明底部会出现价格
-- 看带 **「中国全区」** 的那一行，就是全国最低价和对应服务器
-- 想刷新：鼠标停在物品上时按一下 **Alt**
-- 打开设置：聊天框输入 `/priceinsightcn`
-
-装好后不用每次编译。以后更新：下载新 zip → 关掉游戏 → 覆盖解压目录里的文件 → 再进游戏。
+1. 打开 [Releases](https://github.com/Asasiix/PriceInsightChina/releases)  
+2. 下载 `PriceInsightChina.zip` 并解压  
+3. `/xlsettings` → 实验性功能 → Dev Plugin Locations → 添加解压目录里的 `PriceInsightChina.dll` 并勾选  
+4. 插件安装器 → 开发插件页 → 启用本插件，并关掉原版 Price Insight  
 
 ---
 
 ## 常见问题
 
-**插件安装器里找不到？**  
-看 **开发插件** 页，不要只在「已安装」里找。确认第 2 步已经添加并勾选了 DLL。
+**仓库加了但搜不到？**  
+确认已保存自定义仓库；插件安装器里刷新一下；看是否被过滤成「仅官方」。
 
 **只有旧大区、没有中国全区？**  
-输入 `/priceinsightcn`，确认勾了「中国全区」；并关掉原版 Price Insight。然后重载本插件或重启游戏。
+输入 `/priceinsightcn`，确认勾了「中国全区」；关掉原版 Price Insight；重载本插件或重启游戏。
 
-**价格是实时的吗？**  
-不是。数据来自 [Universalis](https://universalis.app/)，靠玩家上报，可能有几分钟到更久的延迟。真正购买前请再进游戏市场板确认。
-
----
-
-## 给会编译的人（可选）
-
-一般玩家可以忽略本节。
-
-国服 Dalamud 当前多为 .NET 10：
-
-```powershell
-$env:DalamudLibPath = "$env:APPDATA\XIVLauncherCN\addon\Hooks\15.0.4.2\"
-dotnet build -c Release
-```
-
-产物在 `bin\x64\Release\`。Hooks 文件夹版本号以你本机为准。
+**价格准不准？**  
+数据来自 [Universalis](https://universalis.app/)，靠玩家上报，可能有延迟。买之前建议再进游戏市场板确认一眼。
 
 ---
 
