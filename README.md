@@ -22,7 +22,7 @@ https://raw.githubusercontent.com/Asasiix/PriceInsightChina/main/pluginmaster.js
 
 ## 使用
 
-启用后，将鼠标移到可交易物品上即可看到价格行。带「中国全区」字样的为全国范围最低价。悬停时按下 Alt 可强制刷新。配置界面命令为 `/priceinsightcn`（`/priceinsight` 亦可）。
+启用后，将鼠标移到可交易物品上即可看到价格行。带「中国全区」字样的为全国范围最低价。悬停时按住 Shift，会按单价展开更多低价（默认前 10 档，每个服务器只保留最低一档），便于最低价已被买走时改去其他服。悬停时按 Alt 可强制刷新。配置界面命令为 `/priceinsightcn`（`/priceinsight` 亦可）。
 
 ## 说明
 
