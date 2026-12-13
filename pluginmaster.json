@@ -1,0 +1,26 @@
+[
+  {
+    "Author": "Kouzukii / Asasiix",
+    "Name": "Price Insight China",
+    "Punchline": "悬停查看中国全区市场板最低价",
+    "Description": "基于 Price Insight 的国服改版。默认按 Universalis「中国」地区汇总全部服务器物价（原陆行鸟/莫古力/猫小胖/豆豆柴）。\n悬停物品即可看到中国全区最低价和所在服务器。\n请勿与原版 Price Insight 同时启用。\n按 Alt 可刷新价格。",
+    "InternalName": "PriceInsightChina",
+    "AssemblyVersion": "2.11.5.4",
+    "RepoUrl": "https://github.com/Asasiix/PriceInsightChina",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "AcceptsFeedback": true,
+    "Tags": ["marketboard", "items", "price", "china"],
+    "CategoryTags": ["ui", "utility"],
+    "DownloadLinkInstall": "https://github.com/Asasiix/PriceInsightChina/releases/download/v2.11.5.4/PriceInsightChina.zip",
+    "DownloadLinkUpdate": "https://github.com/Asasiix/PriceInsightChina/releases/download/v2.11.5.4/PriceInsightChina.zip",
+    "DownloadLinkTesting": "https://github.com/Asasiix/PriceInsightChina/releases/download/v2.11.5.4/PriceInsightChina.zip",
+    "LastUpdate": 1765600000
+  }
+]
