@@ -1,0 +1,15 @@
+{
+  "Author": "Kouzukii / CN fork",
+  "Name": "Price Insight China",
+  "Punchline": "悬停查看中国全区市场板物价",
+  "Description": "基于 Price Insight 的国服改版。默认按 Universalis 中国区汇总全部服务器物价（原陆行鸟/莫古力/猫小胖/豆豆柴）。请勿与原版 Price Insight 同时启用。",
+  "InternalName": "PriceInsightChina",
+  "AssemblyVersion": "2.11.5.4",
+  "RepoUrl": "https://github.com/kouzukii/ffxiv-priceinsight",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "LoadPriority": 0,
+  "ImageUrls": [],
+  "IconUrl": "",
+  "Tags": ["marketboard", "items", "price", "china"]
+}

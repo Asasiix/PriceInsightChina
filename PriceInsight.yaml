@@ -1,0 +1,13 @@
+name: Price Insight China
+author: Kouzukii / CN fork
+punchline: 悬停查看中国全区市场板物价
+description: |
+  基于 Kouzukii/Price Insight 的国服改版。
+  默认按 Universalis「中国」地区汇总全部服务器物价（原陆行鸟/莫古力/猫小胖/豆豆柴）。
+  7.59 大区合并后跨服可到达全国服，本改版默认开启全区最低价。
+  数据来自 Universalis.app，缓存约 90 分钟；悬停物品时按 Alt 可刷新。
+  请勿与原版 Price Insight 同时启用（会重复往 tooltip 塞价格）。
+repo_url: "https://github.com/kouzukii/ffxiv-priceinsight"
+tags: [marketboard, items, price, china]
+category_tags: [ui, utility]
+internal_name: PriceInsightChina
